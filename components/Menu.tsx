@@ -148,10 +148,75 @@ export default function Menu() {
           ))}
         </div>
 
+        {/* VIEW ALL */}
         <div className="flex justify-end mt-6">
           <button className="bg-[#b91c1c] text-white px-6 py-2 rounded-full text-sm font-bold hover:bg-[#991b1b]">
             VIEW ALL
           </button>
+        </div>
+
+        {/* ---- DIVISOR ---- */}
+        <div className="border-t border-[#f1d0c8] my-8"/>
+
+        {/* ---- OUR PROMISE ---- */}
+        <h2 className="text-2xl font-extrabold text-[#7f1d1d]">Our Promise</h2>
+        <p className="text-sm text-[#7f1d1d]/60 mb-6">Therts no secret spell – only honest the wark!</p>
+
+        <div className="flex gap-6">
+
+          {/* IZQUIERDA */}
+          <div className="flex flex-col gap-4 w-[45%]">
+
+            {/* STATS */}
+            <div className="bg-[#fdf0ee] rounded-2xl p-5">
+              <p className="text-sm text-[#7f1d1d]/70 mb-4">A glimpes roa secret spell – only hocial world!</p>
+              <div className="grid grid-cols-4 gap-2 text-center">
+                {[
+                  { icon: "🚚", label: "ON-TIME\nDELIVERY" },
+                  { icon: "🎨", label: "5100+\nDESIGNS" },
+                  { icon: "📦", label: "2 CR+\nORDERS" },
+                  { icon: "🧁", label: "BAKED\nFRESH" },
+                ].map((s) => (
+                  <div key={s.label} className="flex flex-col items-center gap-1">
+                    <div className="border border-[#f1d0c8] rounded-xl p-2 text-xl">{s.icon}</div>
+                    <p className="text-[10px] font-bold text-[#7f1d1d] whitespace-pre-line leading-tight">{s.label}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* MAGICAL TICKET */}
+            <div className="bg-white border border-[#f1d0c8] rounded-2xl p-5 flex gap-4 items-center">
+              <div className="text-4xl">🎟️</div>
+              <div className="flex flex-col gap-2">
+                <p className="text-base font-extrabold text-[#7f1d1d]">THE MAGICAL TICKET</p>
+                <p className="text-xs text-[#7f1d1d]/60">Add 3 reminders in your account. Win offers worth Rs. 750</p>
+                <button className="bg-[#b91c1c] text-white text-xs font-bold px-4 py-2 rounded-full w-fit hover:bg-[#991b1b]">
+                  UNLOCK NOW
+                </button>
+              </div>
+            </div>
+
+            {/* FOLLOW */}
+            <div className="flex items-center gap-3">
+              <div className="flex -space-x-2">
+                {[1,2,3,4,5].map((i) => (
+                  <div key={i} className="w-8 h-8 rounded-full bg-[#f1d0c8] border-2 border-white"/>
+                ))}
+              </div>
+              <p className="text-sm text-[#7f1d1d] font-medium">Follow us on social!</p>
+            </div>
+          </div>
+
+          {/* DERECHA: grid fotos */}
+          <div className="flex-1 grid grid-cols-2 grid-rows-3 gap-3">
+            {["Roveaut","Rolutse","Bitools Crystal","Cheslds Collesonot","Sohira Cour cand3",""].map((label, i) => (
+              <div key={i} className="bg-[#f1d0c8] rounded-2xl h-36 relative overflow-hidden flex items-end p-2">
+                <span className="text-[10px] text-white font-bold drop-shadow">{label}</span>
+              </div>
+            ))}
+          </div>
+
         </div>
 
       </div>
